@@ -5,6 +5,8 @@ import { entries } from "./entries";
 
 export const metadata: Metadata = {
 	title: "Changelog",
+	description:
+		"Driftbase release notes: new sinks, backfill and pipeline features, fixes and supported Postgres versions for each CLI and hosted service release.",
 	alternates: { canonical: "/changelog" },
 };
 
