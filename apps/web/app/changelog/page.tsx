@@ -5,6 +5,8 @@ import { entries } from "./entries";
 
 export const metadata: Metadata = {
 	title: "Changelog",
+	description:
+		"Release notes for the Driftbase CLI and hosted service: new sinks, fixes and performance changes in each version, newest first.",
 	alternates: { canonical: "/changelog" },
 };
 
